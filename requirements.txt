@@ -4,7 +4,7 @@
 #
 #    pip-compile --no-emit-index-url requirements.in
 #
-alembic==1.17.1
+alembic==1.18.1
     # via -r requirements.in
 annotated-doc==0.0.3
     # via fastapi
@@ -36,11 +36,7 @@ email-validator==2.3.0
     # via
     #   -r requirements.in
     #   pydantic
-exceptiongroup==1.3.0
-    # via
-    #   anyio
-    #   pytest
-fastapi==0.121.0
+fastapi==0.128.0
     # via -r requirements.in
 greenlet==3.2.4
     # via sqlalchemy
@@ -79,19 +75,19 @@ pluggy==1.6.0
     # via
     #   pytest
     #   pytest-cov
-psycopg[binary]==3.2.12
+psycopg[binary]==3.3.2
     # via -r requirements.in
-psycopg-binary==3.2.12
+psycopg-binary==3.3.2
     # via psycopg
-pydantic[email]==2.12.3
+pydantic[email]==2.12.5
     # via
     #   -r requirements.in
     #   fastapi
-pydantic-core==2.41.4
+pydantic-core==2.41.5
     # via pydantic
 pygments==2.19.2
     # via pytest
-pyjwt==2.9.0
+pyjwt==2.10.1
     # via -r requirements.in
 pytest==8.4.2
     # via
@@ -101,32 +97,24 @@ pytest-cov==7.0.0
     # via -r requirements.in
 python-dotenv==1.2.1
     # via -r requirements.in
-python-multipart==0.0.18
+python-multipart==0.0.21
     # via -r requirements.in
 pytokens==0.3.0
     # via black
-ruff==0.14.3
+ruff==0.14.13
     # via -r requirements.in
 sniffio==1.3.1
     # via anyio
-sqlalchemy==2.0.44
+sqlalchemy==2.0.45
     # via
     #   -r requirements.in
     #   alembic
 starlette==0.49.3
     # via fastapi
-tomli==2.3.0
-    # via
-    #   alembic
-    #   black
-    #   coverage
-    #   pytest
 typing-extensions==4.15.0
     # via
     #   alembic
     #   anyio
-    #   black
-    #   exceptiongroup
     #   fastapi
     #   psycopg
     #   pydantic
@@ -134,8 +122,7 @@ typing-extensions==4.15.0
     #   sqlalchemy
     #   starlette
     #   typing-inspection
-    #   uvicorn
 typing-inspection==0.4.2
     # via pydantic
-uvicorn==0.30.6
+uvicorn==0.40.0
     # via -r requirements.in
